@@ -106,6 +106,10 @@ document.addEventListener('DOMContentLoaded', () => {
             
             const formData = new FormData(contactForm);
             const object = Object.fromEntries(formData);
+            
+            // Explicitly add access_key in case the HTML input is missing
+            object.access_key = "f88ea6f7-ef12-40f1-ba66-acbe7e055d7f";
+            
             const json = JSON.stringify(object);
 
             try {

@@ -92,10 +92,10 @@ document.addEventListener('DOMContentLoaded', () => {
         observer.observe(el);
     });
 
-    // --- Form Submission Prevention (for demo) ---
+    // --- Web3Forms Form Submission ---
     const contactForm = document.getElementById('contactForm');
     if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
+        contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
             const btn = contactForm.querySelector('.submit-btn');
             const originalText = btn.textContent;
@@ -104,19 +104,37 @@ document.addEventListener('DOMContentLoaded', () => {
             btn.style.opacity = '0.7';
             btn.style.pointerEvents = 'none';
             
-            // Simulate network request
-            setTimeout(() => {
-                btn.textContent = 'Message Sent!';
-                btn.style.backgroundColor = '#10b981'; // Success green
-                contactForm.reset();
+            const formData = new FormData(contactForm);
+
+            try {
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    body: formData
+                });
                 
+                const data = await response.json();
+                
+                if (data.success) {
+                    btn.textContent = 'Message Sent!';
+                    btn.style.backgroundColor = '#10b981'; // Success green
+                    contactForm.reset();
+                } else {
+                    btn.textContent = 'Error!';
+                    btn.style.backgroundColor = '#ef4444'; // Error red
+                    console.error('Error submitting form:', data.message);
+                }
+            } catch (error) {
+                btn.textContent = 'Error!';
+                btn.style.backgroundColor = '#ef4444'; // Error red
+                console.error('Error submitting form:', error);
+            } finally {
                 setTimeout(() => {
                     btn.textContent = originalText;
                     btn.style.backgroundColor = '';
                     btn.style.opacity = '1';
                     btn.style.pointerEvents = 'auto';
                 }, 3000);
-            }, 1500);
+            }
         });
     }
 

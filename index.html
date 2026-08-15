@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pravin Dabhi | Portfolio</title>
+    <meta name="description" content="Portfolio of Pravin Dabhi, a creative professional delivering premium digital experiences.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="spotlight"></div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">PD</a>
+            
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Expertise</a></li>
+                <li class="nav-item"><a href="#work" class="nav-link">Work</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link cta-link">Let's Talk</a></li>
+            </ul>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content text-center">
+                <p class="hero-subtitle fade-in-up">Pravin Dabhi</p>
+                <h1 class="hero-title fade-in-up delay-1">
+                    SECURING &<br>
+                    SCALING<br>
+                    <span class="highlight">NETWORKS.</span>
+                </h1>
+                <p class="hero-description mx-auto fade-in-up delay-2">
+                    An enthusiastic IT & Networking professional specializing in server operations, ethical hacking, and robust infrastructure.
+                </p>
+                <div class="hero-actions justify-center fade-in-up delay-3">
+                    <a href="#work" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-background">
+                <canvas id="networkCanvas"></canvas>
+            </div>
+        </section>
+
+        <!-- Infinite Marquee Ticker -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+                <span>ETHICAL HACKING &nbsp;&bull;&nbsp; ADVANCE DNS &nbsp;&bull;&nbsp; SERVER OPS &nbsp;&bull;&nbsp; CYBER SECURITY &nbsp;&bull;&nbsp; PYTHON AUTOMATION &nbsp;&bull;&nbsp; </span>
+                <span>ETHICAL HACKING &nbsp;&bull;&nbsp; ADVANCE DNS &nbsp;&bull;&nbsp; SERVER OPS &nbsp;&bull;&nbsp; CYBER SECURITY &nbsp;&bull;&nbsp; PYTHON AUTOMATION &nbsp;&bull;&nbsp; </span>
+                <span>ETHICAL HACKING &nbsp;&bull;&nbsp; ADVANCE DNS &nbsp;&bull;&nbsp; SERVER OPS &nbsp;&bull;&nbsp; CYBER SECURITY &nbsp;&bull;&nbsp; PYTHON AUTOMATION &nbsp;&bull;&nbsp; </span>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">The Mind<br>Behind the Code</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text scroll-animate">
+                        <p class="lead">I believe that strong security is proactive, and great networks are invisible.</p>
+                        
+                        <div class="about-description">
+                            <p>I am an ambitious IT & Networking enthusiast stepping into the tech world with a deep passion for <strong>Cyber Security, Ethical Hacking, and Server Architecture</strong>. While I may be a fresher, my dedication to mastering complex systems sets me apart.</p>
+                            
+                            <p>My journey involves constantly experimenting with <strong>Linux servers, Advanced DNS configurations, and Docker containers</strong>. I don't just learn theory; I apply it by building real-world projects, automating tasks with Python and C, and conducting vulnerability assessments to understand how systems can be breached—and more importantly, how to secure them.</p>
+                            
+                            <p>I am driven by curiosity and a relentless desire to solve problems. Whether it's configuring a secure enterprise network, writing a DevOps automation script, or exploring the intricacies of Advanced Threat Protection (ATP), I approach every challenge with an analytical hacker's mindset.</p>
+                        </div>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <span class="highlight-number">01</span>
+                                <h4>Real-World Projects</h4>
+                                <p>Building hands-on solutions instead of just reading manuals.</p>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="highlight-number">02</span>
+                                <h4>Hacker Mindset</h4>
+                                <p>Thinking like an attacker to build unbreakable defenses.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual fade-in-up">
+                        <div class="profile-img-wrapper">
+                            <img src="assets/images/profile.png" alt="Pravin Dabhi" class="profile-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills / Tech Arsenal Section -->
+        <section class="skills-section section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical<br>Arsenal</h2>
+                </div>
+                
+                <div class="skills-tabs-container">
+                    <div class="skills-tabs">
+                        <button class="tab-btn active" data-target="tab-networking">Networking</button>
+                        <button class="tab-btn" data-target="tab-security">Security</button>
+                        <button class="tab-btn" data-target="tab-programming">Programming</button>
+                    </div>
+                    
+                    <div class="skills-content">
+                        <!-- Networking Tab -->
+                        <div class="tab-pane active" id="tab-networking">
+                            <div class="skill-grid">
+                                <div class="skill-card">
+                                    <div class="skill-icon">🌐</div>
+                                    <h4>Networking Solutions</h4>
+                                    <p>Designing, implementing, and troubleshooting complex enterprise networks.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">🖥️</div>
+                                    <h4>Server Operating</h4>
+                                    <p>Proficient in configuring and managing server environments efficiently.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">🔗</div>
+                                    <h4>Advance DNS</h4>
+                                    <p>Expertise in managing Domain Name Systems, routing, and configurations.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Security Tab -->
+                        <div class="tab-pane" id="tab-security">
+                            <div class="skill-grid">
+                                <div class="skill-card">
+                                    <div class="skill-icon">🛡️</div>
+                                    <h4>Ethical Hacking</h4>
+                                    <p>Conducting vulnerability assessments and penetration testing to secure systems.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">🔐</div>
+                                    <h4>Basic ATP</h4>
+                                    <p>Understanding and implementing Advanced Threat Protection mechanisms.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">👁️‍🗨️</div>
+                                    <h4>Basics of Cyber Security</h4>
+                                    <p>Foundational knowledge of protecting networks, devices, and data from unauthorized access.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Programming Tab -->
+                        <div class="tab-pane" id="tab-programming">
+                            <div class="skill-grid">
+                                <div class="skill-card">
+                                    <div class="skill-icon">🐍</div>
+                                    <h4>Python</h4>
+                                    <p>Writing scripts for automation, data parsing, and backend operations.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">⚙️</div>
+                                    <h4>C Language</h4>
+                                    <p>Strong foundation in low-level programming and system architecture.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">🐳</div>
+                                    <h4>Basics of Docker</h4>
+                                    <p>Containerizing applications for consistent deployment environments.</p>
+                                </div>
+                                <div class="skill-card">
+                                    <div class="skill-icon">🐙</div>
+                                    <h4>GitHub / GitLab</h4>
+                                    <p>Version control, collaboration, and basic CI/CD pipeline management.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section bg-darker" id="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Core<br>Expertise</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">01</div>
+                        <h3 class="service-title">Network Solutions</h3>
+                        <p class="service-desc">Designing, implementing, and managing secure and efficient network infrastructures.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">02</div>
+                        <h3 class="service-title">Ethical Hacking</h3>
+                        <p class="service-desc">Identifying vulnerabilities and securing systems against threats using advanced protocols like ATP.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">03</div>
+                        <h3 class="service-title">Server Operations</h3>
+                        <p class="service-desc">Managing servers, configuring Advanced DNS, and automating deployments using Python and Docker.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Section -->
+        <section class="work section" id="work">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Selected<br>Works</h2>
+                </div>
+                <div class="work-grid">
+                    <article class="work-item">
+                        <div class="work-image-container">
+                            <img src="assets/images/project_network.jpg" alt="Enterprise Network Setup" class="work-image">
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">Enterprise Network Setup</h3>
+                            <p class="work-category">Networking & DNS</p>
+                        </div>
+                    </article>
+                    <article class="work-item">
+                        <div class="work-image-container">
+                            <img src="assets/images/project_security.jpg" alt="Vulnerability Assessment" class="work-image">
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">Vulnerability Assessment</h3>
+                            <p class="work-category">Ethical Hacking & ATP</p>
+                        </div>
+                    </article>
+                    <article class="work-item">
+                        <div class="work-image-container">
+                            <img src="assets/images/project_automation.jpg" alt="Server Automation Tool" class="work-image">
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">Server Automation Tool</h3>
+                            <p class="work-category">Python & Docker</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Build<br>Something<br>Bold.</h2>
+                    <p class="contact-desc">Currently accepting new projects. Let's discuss how I can help bring your vision to life.</p>
+                    
+                    <div class="contact-details">
+                        <a href="mailto:pravindabhi9327@gmail.com" class="contact-link">pravindabhi9327@gmail.com</a>
+                        <div class="social-links">
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Pravin Dabhi. All rights reserved.</p>
+            <p class="back-to-top"><a href="#home">Back to top ↑</a></p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
